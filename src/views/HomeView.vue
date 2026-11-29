@@ -120,7 +120,7 @@ function reset() {
           <span class="seasonal-icon">❄️</span>
           <div>
             <h3>겨울철 반려동물 건강 관리</h3>
-            <p>본격적인 추위가 오기 전, 우리 아이 지키는 필수 수칙! (11/26 갱신)</p>
+            <p>본격적인 추위가 오기 전, 우리 아이 지키는 필수 수칙! (11/30 갱신)</p>
           </div>
         </div>
         <div class="seasonal-tips-grid">
@@ -199,6 +199,10 @@ function reset() {
           <div class="tip-item">
             <span class="tip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 2.4 1.2 4.5 3 5.7V17h8v-2.3c1.8-1.2 3-3.3 3-5.7a7 7 0 0 0-7-7z"/><path d="M9 21h6"/></svg></span>
             <span class="tip-text">입냄새는 구강 건강 적신호 — 양치 습관·덴탈 간식·구강 케어 제품으로 관리 (11월 펫케어 트렌드)</span>
+          </div>
+          <div class="tip-item">
+            <span class="tip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></span>
+            <span class="tip-text">바깥 활동이 어려운 날엔 간식을 숨겨 찾는 노즈워크·터그놀이로 실내 활동량 채우기</span>
           </div>
         <div class="tip-item emergency-tip">
             <span class="tip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
