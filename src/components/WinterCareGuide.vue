@@ -126,7 +126,9 @@ const careTips = [
       t('winterKennelCoughVax'),
       t('winterElectricMat'),
       t('winterNoseworkTip'),
-      t('winterHumidity')
+      t('winterHumidity'),
+      t('winterFireSafety'),
+      t('winterDeicer')
     ]
   },
   {
